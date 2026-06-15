@@ -2,6 +2,7 @@
 https://www.figma.com/make/TQ40PorEGq0Rrvcfucp365/Game-of-Thrones-Layout?t=OiNI9rMsx1DiJZgN-20&fullscreen=1
 fazer a documentacao do projeto
 salvar o layout no repositorio
+
 Navbar — fixa no topo com links de navegação e botão "Watch Now", responsiva com menu hambúrguer
 
 Hero — fundo de castelo sombrio com título em fonte gótica, ornamentos dourados e citação de Cersei
